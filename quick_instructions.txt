@@ -1,0 +1,14 @@
+Quick instructions
+
+1) Make sure git is installed on your machine.
+   - On Ubuntu/Debian: sudo apt update && sudo apt install -y git
+   - On macOS: brew install git
+
+2) Run the fetch script:
+   chmod +x fetch-repos.sh
+   ./fetch-repos.sh
+
+3) After completion, inspect the ./collected_files/ folder created in the same directory.
+   It should contain the frontend/backend Dockerfiles (if present in the repo) and the Ansible templates.
+
+If the script couldn't find expected files, please tell me and I can fetch and include them directly in a new zip.
